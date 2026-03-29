@@ -7,7 +7,7 @@ I’m Nitin — a financial services technology delivery leader who also builds 
 - 👯 I’m looking to collaborate on: open-source agent orchestration utilities, developer productivity tooling, and small AI product experiments
 - 🤔 I’m looking for help with: scaling up the solutions developed through Agentic frameworks
 - 💬 Ask me about: AI agent orchestration, shipping AI features into products, platform modernization, delivery leadership in regulated environments
-- 📫 How to reach me: LinkedIn: [https://www.linkedin.com (add your exact profile link)](https://www.linkedin.com/in/nitin-vishwakarma-2367782/) • GitHub: https://github.com/vishwakarmanitin-21
+- 📫 How to reach me: LinkedIn: https://www.linkedin.com/in/nitin-vishwakarma-2367782/ • GitHub: https://github.com/vishwakarmanitin-21
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I enjoy turning “AI demos” into “AI in production” with simple, repeatable engineering patterns.
 

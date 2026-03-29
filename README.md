@@ -13,9 +13,9 @@ I’m Nitin — a financial services technology delivery leader who also builds 
 
 ### Featured work
 
-- *photo-brain*: Local-first Windows desktop app to clean and organize large photo libraries—dedupe, quality scoring, face detection, event grouping, and fast keyboard-based review (offline, no cloud uploads).
+- **photo-brain**: Local-first Windows desktop app to clean and organize large photo libraries—dedupe, quality scoring, face detection, event grouping, and fast keyboard-based review (offline, no cloud uploads).
 
-- *Speak-up*: Voice AI productivity tool (FlowAI) that turns speech into structured, polished output—emails, PRDs, LinkedIn posts, dev comments, and notes—using push-to-talk recording, Whisper (cloud or local), and GPT-based rewrite modes.
+- **Speak-up**: Voice AI productivity tool (FlowAI) that turns speech into structured, polished output—emails, PRDs, LinkedIn posts, dev comments, and notes—using push-to-talk recording, Whisper (cloud or local), and GPT-based rewrite modes.
 
 ### What you’ll find here
 
